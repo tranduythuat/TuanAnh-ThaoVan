@@ -162,7 +162,8 @@ header {
 
 .main-photo .img-box .hero-img {
     background: url("https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/TuanAnh-ThaoVan/couple/hero.JPG") no-repeat 23% 66% / 230%;
-    width: 315px;
+    max-width: 315px;
+    width: 100%;
     aspect-ratio: 800 / 1200;
     display: block;
 }
@@ -211,7 +212,7 @@ header {
 
 @media (max-width: 500px) {
     .main-photo .img-box .hero-img {
-        width: calc((315 / 500) * 100vw);
+        max-width: calc((315 / 500) * 100vw);
     }
 
     .main-photo .photo-overlay .number {
